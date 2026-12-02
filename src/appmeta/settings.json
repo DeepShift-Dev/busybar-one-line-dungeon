@@ -1,0 +1,33 @@
+{
+  "format_version": 1,
+  "version": 2,
+  "fields": {
+    "easy": {
+      "type": "boolean",
+      "label": "Easier rolls",
+      "description": "Every number to roll is 3 lower, for younger heroes.",
+      "default": false
+    },
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "default": true
+    },
+    "show_tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "default": "once",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ]
+    }
+  }
+}

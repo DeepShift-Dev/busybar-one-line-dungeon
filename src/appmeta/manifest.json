@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.dungeon",
+  "name": "One-Line Dungeon",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "A tiny dungeon crawl that fits on one line. Roll the twenty-sided die, fight or sneak, and reach the dragon.",
+  "author": "DeepShift-Dev",
+  "heap_size_kib": 160
+}
