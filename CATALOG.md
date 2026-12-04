@@ -23,6 +23,9 @@ goblin, a pit, a chest, a trader. Reach the dragon in the last room with your he
 - **Press Start/Pause** (or OK) to do it. FIGHT 11+ means roll 11 or more on a fair twenty-sided die.
 - **A natural 20** is a critical: it always works and brings a heart back. **A natural 1** is a fumble: it always
   misses and you drop a coin.
+- **Status light**: after every move in a room, green when it goes well, red for a miss, a hurt or a waking mimic,
+  gold for a beaten foe, gold found or a door opened, blue when you flee or can't afford an item. Also green for a
+  lucky streak, gold for a win and red when a run is lost.
 - **Back** saves your run and returns to the menu; CONTINUE picks it up later. The run is also saved at every room.
 
 ## Today's dungeon
